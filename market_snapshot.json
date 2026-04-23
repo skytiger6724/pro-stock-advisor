@@ -1,0 +1,349 @@
+{
+  "generated_at": "2026-04-23T15:20:25.024059",
+  "stocks": [
+    {
+      "ticker": "2330",
+      "name": "台積電",
+      "current_price": 2050.0,
+      "change_1d": 0.0,
+      "tags": [
+        "技術面偏多",
+        "法人偏多",
+        "外資大買",
+        "RSI超買",
+        "W底",
+        "KD高檔死亡交叉"
+      ],
+      "ai_summary": "台積電｜偏多｜RSI:78(超買)｜W底｜技術信心:92%｜法人信心:90%",
+      "technical_signal": "bullish",
+      "institution_signal": "bullish",
+      "confidence": 92,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "2317",
+      "name": "鴻海",
+      "current_price": 221.0,
+      "change_1d": 4.74,
+      "tags": [
+        "技術面偏多",
+        "法人偏空",
+        "外資大賣",
+        "RSI超買",
+        "W底"
+      ],
+      "ai_summary": "鴻海｜中立偏多｜RSI:83(超買)｜W底｜技術信心:65%｜法人信心:65%",
+      "technical_signal": "bullish",
+      "institution_signal": "bearish",
+      "confidence": 65,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "2454",
+      "name": "聯發科",
+      "current_price": 2295.0,
+      "change_1d": 9.81,
+      "tags": [
+        "技術面偏多",
+        "法人偏多",
+        "外資大買",
+        "RSI超買",
+        "W底"
+      ],
+      "ai_summary": "聯發科｜偏多｜RSI:94(超買)｜W底｜技術信心:65%｜法人信心:60%",
+      "technical_signal": "bullish",
+      "institution_signal": "bullish",
+      "confidence": 65,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "2303",
+      "name": "聯電",
+      "current_price": 78.5999984741211,
+      "change_1d": 3.15,
+      "tags": [
+        "技術面偏多",
+        "RSI超買",
+        "KD高檔死亡交叉"
+      ],
+      "ai_summary": "聯電｜中立偏多｜RSI:80(超買)｜｜技術信心:65%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 65,
+      "patterns": []
+    },
+    {
+      "ticker": "2881",
+      "name": "兆豐金",
+      "current_price": 88.30000305175781,
+      "change_1d": 0.68,
+      "tags": [
+        "技術面偏多",
+        "法人偏多",
+        "外資大買",
+        "W底"
+      ],
+      "ai_summary": "兆豐金｜偏多｜RSI:62(正常)｜W底｜技術信心:60%｜法人信心:60%",
+      "technical_signal": "bullish",
+      "institution_signal": "bullish",
+      "confidence": 60,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "2891",
+      "name": "中信金",
+      "current_price": 53.5,
+      "change_1d": 0.94,
+      "tags": [
+        "技術面偏多",
+        "W底"
+      ],
+      "ai_summary": "中信金｜中立偏多｜RSI:61(正常)｜W底｜技術信心:60%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 60,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "2002",
+      "name": "中鋼",
+      "current_price": 19.549999237060547,
+      "change_1d": -1.01,
+      "tags": [
+        "技術面偏空",
+        "W底"
+      ],
+      "ai_summary": "中鋼｜中立偏空｜RSI:60(正常)｜W底｜技術信心:60%｜法人信心:50%",
+      "technical_signal": "bearish",
+      "institution_signal": "neutral",
+      "confidence": 60,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "1101",
+      "name": "台泥",
+      "current_price": 24.5,
+      "change_1d": -1.01,
+      "tags": [
+        "技術面偏多",
+        "W底"
+      ],
+      "ai_summary": "台泥｜中立偏多｜RSI:65(正常)｜W底｜技術信心:60%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 60,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "1216",
+      "name": "統一",
+      "current_price": 72.4000015258789,
+      "change_1d": 0.56,
+      "tags": [
+        "技術面偏多",
+        "W底"
+      ],
+      "ai_summary": "統一｜中立偏多｜RSI:61(正常)｜W底｜技術信心:70%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 70,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "2912",
+      "name": "統一超",
+      "current_price": 238.5,
+      "change_1d": 0.85,
+      "tags": [
+        "技術面偏多",
+        "RSI超買",
+        "W底",
+        "KD高檔死亡交叉"
+      ],
+      "ai_summary": "統一超｜中立偏多｜RSI:71(超買)｜W底｜技術信心:70%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 70,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "2308",
+      "name": "台達電",
+      "current_price": 2015.0,
+      "change_1d": 0.0,
+      "tags": [
+        "技術面偏多",
+        "RSI超買",
+        "W底",
+        "KD高檔死亡交叉"
+      ],
+      "ai_summary": "台達電｜中立偏多｜RSI:91(超買)｜W底｜技術信心:65%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 65,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "2327",
+      "name": "國巨",
+      "current_price": 315.5,
+      "change_1d": -2.32,
+      "tags": [
+        "技術面偏多",
+        "RSI超買",
+        "W底",
+        "KD高檔死亡交叉"
+      ],
+      "ai_summary": "國巨｜中立偏多｜RSI:81(超買)｜W底｜技術信心:70%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 70,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "3008",
+      "name": "大立光",
+      "current_price": 2585.0,
+      "change_1d": -2.27,
+      "tags": [
+        "技術面偏多",
+        "W底"
+      ],
+      "ai_summary": "大立光｜中立偏多｜RSI:68(正常)｜W底｜技術信心:95%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 95.0,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "2412",
+      "name": "中華電",
+      "current_price": 136.5,
+      "change_1d": -0.36,
+      "tags": [
+        "技術面偏多",
+        "法人偏多",
+        "RSI超買",
+        "W底",
+        "KD高檔死亡交叉"
+      ],
+      "ai_summary": "中華電｜偏多｜RSI:73(超買)｜W底｜技術信心:65%｜法人信心:60%",
+      "technical_signal": "bullish",
+      "institution_signal": "bullish",
+      "confidence": 65,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "4904",
+      "name": "遠傳",
+      "current_price": 95.4000015258789,
+      "change_1d": -0.21,
+      "tags": [
+        "技術面偏多",
+        "W底"
+      ],
+      "ai_summary": "遠傳｜中立偏多｜RSI:63(正常)｜W底｜技術信心:70%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 70,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "3045",
+      "name": "龍頭",
+      "current_price": 113.0,
+      "change_1d": -0.44,
+      "tags": [
+        "技術面偏多",
+        "RSI超買"
+      ],
+      "ai_summary": "龍頭｜中立偏多｜RSI:90(超買)｜｜技術信心:60%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 60,
+      "patterns": []
+    },
+    {
+      "ticker": "5871",
+      "name": "中租-KY",
+      "current_price": 121.0,
+      "change_1d": 2.98,
+      "tags": [
+        "技術面偏多",
+        "RSI超買",
+        "W底"
+      ],
+      "ai_summary": "中租-KY｜中立偏多｜RSI:73(超買)｜W底｜技術信心:70%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 70,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "0050",
+      "name": "元大台灣50",
+      "current_price": 86.3499984741211,
+      "change_1d": 0.41,
+      "tags": [
+        "技術面偏多",
+        "RSI超買",
+        "W底"
+      ],
+      "ai_summary": "元大台灣50｜中立偏多｜RSI:87(超買)｜W底｜技術信心:65%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 65,
+      "patterns": [
+        "W底"
+      ]
+    },
+    {
+      "ticker": "0056",
+      "name": "元大高股息",
+      "current_price": 42.61000061035156,
+      "change_1d": 1.52,
+      "tags": [
+        "技術面偏多",
+        "RSI超買",
+        "W底"
+      ],
+      "ai_summary": "元大高股息｜中立偏多｜RSI:95(超買)｜W底｜技術信心:60%｜法人信心:50%",
+      "technical_signal": "bullish",
+      "institution_signal": "neutral",
+      "confidence": 60,
+      "patterns": [
+        "W底"
+      ]
+    }
+  ]
+}

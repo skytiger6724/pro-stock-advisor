@@ -1,0 +1,9 @@
+{
+  "name": "pro-stock-advisor-frontend",
+  "version": "1.0.0",
+  "description": "Apple Light UI for Pro Stock Advisor",
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "start": "npx serve . -p 3000"
+  }
+}
